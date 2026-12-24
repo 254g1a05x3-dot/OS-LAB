@@ -71,7 +71,7 @@
 
 # 18. Print a file lp file1
 # Output:
- ![output](Images/lp.png)
+ ![OUTPUT](lp.png)
 
 # 19. Display manual of a command man ls
 # Output:
