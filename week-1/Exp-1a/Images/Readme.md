@@ -1,7 +1,7 @@
 #Experiment-1
 ##1 a) Practicing of Basic UNIX Commands.
 ##Aim:Basic Unix Commands
-##1.Display current system date and time
+#1.Display current system date and time
 # Output:
 ![OUTPUT](date.png)
 
