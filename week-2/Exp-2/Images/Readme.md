@@ -120,6 +120,7 @@ int main()
 
     exit(0);
 }
+
 # INPUT FILE: example.txt
 This is an example file.
 Operating Systems Lab.
