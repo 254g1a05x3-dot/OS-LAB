@@ -4,8 +4,7 @@
 To Simulate UNIX commands like cp,ls,grep,etc.,
 # 1.COPY COMMAND
 # Source code
- #include <stdio.h>
-
+#include <stdio.h>
 int main()
 {
     FILE *src, *dest;
@@ -50,7 +49,7 @@ int main()
 # Execution:
 gcc cp.c -o cp
 ./cp
-
+# OUTPUT
 ![OUTPUT](cp.png)
 # 2.LS COMMAND
 # SOURCE CODE
@@ -85,7 +84,7 @@ int main()
 # Execution:
 gcc ls.c -o ls
 ./ls
-
+# OUTPUT
 ![OUTPUT](lsc.png)
 # 3.GREP COMMAND
 # SOURCE CODE
@@ -128,7 +127,7 @@ int main()
 # Execution:
 gcc grep.c -o grep
 ./grep
-
+# OUTPUT
 ![OUTPUT](grep.png)
 # 4.TOUCH COMMAND
 # SOURCE CODE
@@ -160,7 +159,7 @@ int main()
 # Execution:
 gcc touch.c -o touch
 ./touch
-
+# OUTPUT
 ![OUTPUT](touch.png)
 # 5.CAT COMMAND
 # SOURCE CODE
@@ -197,7 +196,7 @@ int main()
 # Execution:
 gcc cat.c -o cat
 ./cat
-
+# OUTPUT
 ![OUTPUT](catc.png)
 ## RESULT
 Thus, the UNIX commands cp, ls, grep, touch and cat were successfully simulated using C programming.
